@@ -5,6 +5,5 @@ archive.zip
 *.zip
 *.csv
 !outputs/tables/*.csv
-outputs/models/
 __pycache__/
 .ipynb_checkpoints/

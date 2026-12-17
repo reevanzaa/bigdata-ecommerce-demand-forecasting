@@ -50,8 +50,8 @@ FinalProject/
 │   │   ├── model_comparison.png            # Perbandingan MAE, RMSE, Non-zero MAPE antar model
 │   │   ├── actual_vs_predicted.png         # Total permintaan harian aktual vs prediksi (17–30 Nov)
 │   │   └── feature_importance.png          # Top 15 fitur paling berpengaruh (LightGBM terbaik)
-│   ├── models/                             # (Dikecualikan di .gitignore)
-│   │   └── lgbm_best_model.joblib          # Artefak model LightGBM terbaik
+│   ├── models/
+│   │   └── lgbm_best_model.joblib          # Artefak model LightGBM terbaik (8,11 MB)
 │   └── tables/
 │       ├── eda_daily_summary.csv           # Ringkasan transaksi harian
 │       ├── eda_event_type.csv              # Distribusi event_type
